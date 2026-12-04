@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+
+    <!-- INFO -->
+    <section class="info">
+            <h1>Let's talk about your project</h1>
+            <p>A real person replies within one business day.</p>
+
+            <b>hello@example.com</b>
+            <span>General questions and quotes</span>
+
+            <b>+1 (555) 014-2290</b>
+            <span>Mon–Fri, 9am–5pm</span>
+
+            <b>214 Harbor Street</b>
+            <span>Portland, OR 97204</span>
+    </section>
+
+    <!-- FORM -->
+    <form action="">
+        <div class="chips">
+            <span>
+                <input type="radio" name="topic" id="t1" checked>
+                <label for="t1">New projects</label>
+            </span>
+            <span>
+                <input type="radio" name="topic" id="t2">
+                <label for="t2">Support</label>
+            </span>
+            <span>
+                <input type="radio" name="topic" id="t3">
+                <label for="t3">Partnership</label>
+            </span>
+        </div>
+
+        <div class="row">
+            <div class="field">
+                <input id="name" placeholder=" " required>
+                <label for="name">Full name</label>
+            </div>
+            <div class="field">
+                <input id="email" type="email" placeholder=" " required>
+                <label for="email">Email address</label>
+            </div>
+        </div>
+
+        <div class="field">
+            <textarea id="msg" placeholder=" " required></textarea>
+            <label for="msg">Your message</label>
+        </div>
+
+        <button>Send Message</button>
+    </form>
+
+  </main>
+
+</body>
+</html>

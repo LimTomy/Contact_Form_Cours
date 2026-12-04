@@ -1,0 +1,182 @@
+/* BASE */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 24px 16px;
+    display: grid;
+    place-items: center;
+    background: gainsboro;
+    color: darkslategray;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* CARD */
+.card {
+    display: grid;
+    grid-template-columns: 5fr 7fr;
+    width: 100%;
+    max-width: 900px;
+    background: white;
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.35);
+}
+
+/* INFO */
+.info {
+    background: darkslateblue;
+    color: whitesmoke;
+    padding: 44px 36px;
+}
+.info h1 {
+    margin: 0 0 12px;
+    font-size: 2.2rem;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+}
+
+.info p {
+    margin: 0 0 32px;
+    color: lightsteelblue;
+}
+
+.info b {
+    display: block;
+    font-weight: 500;
+}
+
+.info span {
+    display: block;
+    margin-bottom: 16px;
+    color: lightsteelblue;
+    font-size: 0.9rem;
+}
+
+/* FORM */
+form {
+    display: grid;
+    gap: 18px;
+    padding: 44px 40px;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+/* FIELD */
+.field {
+    position: relative;
+}
+.field input,
+.field textarea {
+    width: 100%;
+    font: inherit;
+    padding: 24px 14px 8px;
+    background: whitesmoke;
+    border: 1.5px solid transparent;
+    border-radius: 14px;
+    transition: border-color 0.15s, background 0.15s, box-shadow 0.15s;
+}
+
+.field textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* LABELS */
+.field label {
+    position: absolute;
+    left: 15px;
+    top: 15px;
+    color: slategray;
+    pointer-events: none;
+    transition: transform 0.15s, color 0.15s;
+    transform-origin: left top;
+}
+
+.field input:focus + label,
+.field input:not(:placeholder-shown) + label,
+.field textarea:focus + label,
+.field textarea:not(:placeholder-shown) + label {
+    transform: translateY(-10px) scale(0.78);
+    color: darkslateblue;
+}
+
+/* FOCUS */
+.field input:focus,
+.field textarea:focus {
+    outline: none;
+    background: white;
+    border-color: darkslateblue;
+    box-shadow: 0 0 0 4px rgba(72, 61, 139, 0.15);
+}
+
+/* CHIPS */
+.chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.chips input {
+    position: absolute;
+    opacity: 0;
+}
+
+.chips label {
+    display: inline-block;
+    padding: 8px 15px;
+    border: 1.5px solid gainsboro;
+    border-radius: 999px;
+    color: slategray;
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.chips input:checked + label {
+    background: darkslateblue;
+    border-color: darkslateblue;
+    color: white;
+}
+
+/* BUTTON */
+button {
+    padding: 15px;
+    font: inherit;
+    font-weight: bold;
+    color: white;
+    background: darkslateblue;
+    border: 0;
+    border-radius: 14px;
+    transition: filter 0.15s;
+}
+
+button:hover {
+    filter: brightness(1.15);
+}
+
+/* MOBILE */
+@media (max-width: 760px) {
+    .card {
+        grid-template-columns: 1fr;
+    }
+
+    .row {
+        grid-template-columns: 1fr;
+    }
+
+    form {
+        padding: 32px;
+    }
+}
